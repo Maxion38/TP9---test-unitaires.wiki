@@ -7,5 +7,5 @@ Pour voir une coutre vidéo démontrant le bon fonctionnement des tests unitaire
 **Code coverage :**<br>
 Le code coverage est un indicateur qui montre la couverture du code geré par les tests unitaires.<br>
 Le code coverage du TP7 est de 100% ce qui veut dire que toutes les lignes de code ont été executées.<br>
-Celui du TP9 est de 64% ce qui veut dire qui certains tests auraient pu être plus poussés.<br>
+Celui du TP9 est de 64% ce qui veut dire que certains tests auraient pu être plus poussés.<br>
 Ce qui fait un total de 88%.
